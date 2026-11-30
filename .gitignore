@@ -1,0 +1,13 @@
+# Environment variables
+.env
+**/.env
+.env.*
+!**/.env.example
+
+# Python virtual environments
+env/
+**/env/
+venv/
+**/venv/
+.venv/
+**/.venv/
