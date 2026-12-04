@@ -34,7 +34,11 @@ CSRF_TRUSTED_ORIGINS = [
 
 # Tell the browser which origins are allowed to read our responses (CORS).
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:3000",
+    origin.strip()
+    for origin in os.environ.get(
+        "CORS_ALLOWED_ORIGINS",
+        "http://localhost:3000"
+    ).split(",")
 ]
 
 
